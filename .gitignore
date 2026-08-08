@@ -1,0 +1,109 @@
+# ============================================================================
+# General-purpose .gitignore
+# ============================================================================
+
+# ---- Operating System ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ---- Editors / IDEs ----
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.iml
+*.ipr
+*.iws
+.vs/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ---- Logs ----
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- Environment / Secrets ----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# ---- Node.js ----
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Java / JVM ----
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# ---- .NET ----
+bin/
+obj/
+*.dll
+*.pdb
+
+# ---- Go ----
+*.exe
+*.exe~
+*.test
+*.out
+
+# ---- Rust ----
+target/
+Cargo.lock
+
+# ---- Package archives ----
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ---- Dependencies / lockfiles (uncomment if you do not want to track them) ----
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
